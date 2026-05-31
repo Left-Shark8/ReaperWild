@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ReaperWildConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ChatPrefix>[Wild]</ChatPrefix>
+  <ChatColor>green</ChatColor>
+  <CooldownSeconds>300</CooldownSeconds>
+  <MaxAttempts>40</MaxAttempts>
+  <BorderPadding>80</BorderPadding>
+  <GroundOffset>3</GroundOffset>
+  <AvoidWater>true</AvoidWater>
+</ReaperWildConfiguration>
